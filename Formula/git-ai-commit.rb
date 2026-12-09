@@ -5,21 +5,21 @@
 class GitAiCommit < Formula
   desc "Generate Git commit messages from staged diffs using your preferred LLM CLI."
   homepage "https://github.com/takai/git-ai-commit"
-  version "0.9.0"
+  version "0.10.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/takai/git-ai-commit/releases/download/v0.9.0/git-ai-commit_0.9.0_darwin_amd64.zip"
-      sha256 "e5b80a2eef78c6f7df7e8e46f46860214b16c0d9e308f77472d342a8ac5a8cc8"
+      url "https://github.com/takai/git-ai-commit/releases/download/v0.10.0/git-ai-commit_0.10.0_darwin_amd64.zip"
+      sha256 "9c1c5d5ab45cb3e0c033f5248cfb68143f276c5c30d3960c3189a69d792096e4"
 
       define_method(:install) do
         bin.install "git-ai-commit"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/takai/git-ai-commit/releases/download/v0.9.0/git-ai-commit_0.9.0_darwin_arm64.zip"
-      sha256 "a3f80f115227cd6e2dd1faa871bbc16e3857da99b11f1ad5d1ed18b0de4906cb"
+      url "https://github.com/takai/git-ai-commit/releases/download/v0.10.0/git-ai-commit_0.10.0_darwin_arm64.zip"
+      sha256 "04813359f2425c4452590c7315ecf8446678b6a664d5251c77ba7bdffb867696"
 
       define_method(:install) do
         bin.install "git-ai-commit"
@@ -29,15 +29,15 @@ class GitAiCommit < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/takai/git-ai-commit/releases/download/v0.9.0/git-ai-commit_0.9.0_linux_amd64.tar.gz"
-      sha256 "a380f590512f5e7f73c710703a445c87226d12165388f83d889647bc240e7646"
+      url "https://github.com/takai/git-ai-commit/releases/download/v0.10.0/git-ai-commit_0.10.0_linux_amd64.tar.gz"
+      sha256 "fc095bef968f835b161d6ca18bdd3584e5e01a053e916e89b68659a46c94abbf"
       define_method(:install) do
         bin.install "git-ai-commit"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/takai/git-ai-commit/releases/download/v0.9.0/git-ai-commit_0.9.0_linux_arm64.tar.gz"
-      sha256 "e26ae02fca4da537c169c4c29baada69929c70da3224bfb864d3985f8ebe1e20"
+      url "https://github.com/takai/git-ai-commit/releases/download/v0.10.0/git-ai-commit_0.10.0_linux_arm64.tar.gz"
+      sha256 "e9eafb801ead65625c4279c1273b65977f60fe1e1b2d2e721168904780f87ca5"
       define_method(:install) do
         bin.install "git-ai-commit"
       end
